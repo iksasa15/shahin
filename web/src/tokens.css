@@ -1,0 +1,68 @@
+/* نظام هوية شاهين — ألوان أبشرية، مقياس حديث */
+:root {
+  /* ألوان أساسية */
+  --color-primary: #006633;
+  --color-primary-hover: #008045;
+  --color-primary-muted: #0d7a4d;
+  --color-primary-pressed: #004d27;
+  --color-accent: #0ea56e;
+  --color-accent-soft: rgba(14, 165, 110, 0.12);
+
+  /* أسطح */
+  --color-bg: #eef5f0;
+  --color-bg-elevated: #f7fbf8;
+  --color-surface: #ffffff;
+  --color-surface-2: #f3faf6;
+
+  /* نصوص */
+  --color-text: #0f1f17;
+  --color-text-secondary: #4a5f55;
+  --color-text-tertiary: #6b7f75;
+
+  /* حدود وظلال */
+  --color-border: rgba(0, 102, 51, 0.12);
+  --color-border-strong: rgba(0, 102, 51, 0.2);
+  --shadow-xs: 0 1px 2px rgba(15, 31, 23, 0.04);
+  --shadow-sm: 0 2px 8px rgba(0, 102, 51, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 102, 51, 0.08);
+  --shadow-lg: 0 16px 48px rgba(0, 77, 39, 0.1);
+
+  /* نصف قطر */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  /* مسافات (8px base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+
+  /* تخطيط */
+  --layout-max: 1040px;
+  --header-blur: 16px;
+
+  --ease-out: cubic-bezier(0.33, 1, 0.68, 1);
+  --duration-fast: 0.15s;
+
+  /* توافق مع الأسماء القديمة */
+  --shahin-green: var(--color-primary);
+  --shahin-green-dark: var(--color-primary-pressed);
+  --shahin-gold: #5a9e7f;
+  --shahin-gold-dark: #3d7a5c;
+  --shahin-bg: var(--color-bg);
+  --shahin-surface: var(--color-surface);
+  --shahin-text: var(--color-text);
+  --shahin-text-muted: var(--color-text-secondary);
+  --shahin-border: rgba(0, 102, 51, 0.14);
+  --shahin-shadow: var(--shadow-md);
+  --shahin-radius-lg: var(--radius-xl);
+  --shahin-radius-md: var(--radius-lg);
+  --shahin-max-width: var(--layout-max);
+}

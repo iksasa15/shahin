@@ -1,0 +1,221 @@
+.module-page {
+  width: 100%;
+  padding-top: var(--space-6);
+}
+
+.module-page__layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+@media (min-width: 880px) {
+  .module-page__layout {
+    grid-template-columns: 220px 1fr;
+    gap: var(--space-8);
+  }
+}
+
+.module-page__aside {
+  padding: var(--space-4) var(--space-4);
+}
+
+.module-page__aside-title {
+  margin: 0 0 var(--space-3);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--color-text-tertiary);
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.module-page__nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.module-page__nav-link {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-3);
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  color: var(--color-text);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-align: right;
+  border: 1px solid transparent;
+  transition:
+    background 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.module-page__nav-link img {
+  border-radius: var(--radius-sm);
+  flex-shrink: 0;
+}
+
+.module-page__nav-link:hover {
+  background: var(--color-surface-2);
+  border-color: var(--color-border);
+}
+
+.module-page__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  min-width: 0;
+}
+
+.module-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  justify-content: flex-end;
+}
+
+.module-page__head {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  text-align: right;
+  padding: var(--space-5) var(--space-5);
+}
+
+.module-page__icon {
+  flex-shrink: 0;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface-2);
+  padding: var(--space-2);
+}
+
+.module-page__title {
+  margin: 0 0 var(--space-2);
+  font-size: clamp(1.2rem, 2.2vw, 1.45rem);
+  font-weight: 900;
+  color: var(--color-primary-pressed);
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.module-page__intro {
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--color-text-secondary);
+}
+
+.module-page__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-3);
+}
+
+@media (max-width: 520px) {
+  .module-page__stats {
+    grid-template-columns: 1fr;
+  }
+}
+
+.module-page__stat {
+  padding: var(--space-4) var(--space-5);
+  text-align: right;
+  transition: box-shadow 0.2s ease;
+}
+
+.module-page__stat:hover {
+  box-shadow: var(--shadow-sm);
+}
+
+.module-page__stat-value {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 900;
+  color: var(--color-primary);
+  margin-bottom: var(--space-1);
+  letter-spacing: -0.02em;
+}
+
+.module-page__stat-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--color-text-tertiary);
+}
+
+.module-page__section-title {
+  margin: 0 0 var(--space-3);
+  font-size: 0.9375rem;
+  font-weight: 800;
+  color: var(--color-primary-pressed);
+  text-align: right;
+}
+
+.module-page__table-wrap {
+  overflow: hidden;
+}
+
+.module-page__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.module-page__table th,
+.module-page__table td {
+  padding: var(--space-3) var(--space-4);
+  text-align: right;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.module-page__table tbody tr:hover {
+  background: var(--color-surface-2);
+}
+
+.module-page__table th {
+  background: linear-gradient(180deg, #e8f4ef, #eef7f2);
+  color: var(--color-primary-pressed);
+  font-weight: 800;
+  font-size: 0.8125rem;
+}
+
+.module-page__table tr:last-child td {
+  border-bottom: none;
+}
+
+.module-page__muted {
+  color: var(--color-text-tertiary);
+  font-size: 0.8125rem;
+}
+
+.level-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  border-radius: var(--radius-full);
+  border: 1px solid transparent;
+}
+
+.level-badge--low {
+  background: rgba(0, 102, 51, 0.08);
+  color: var(--color-primary-muted);
+  border-color: var(--color-border);
+}
+
+.level-badge--mid {
+  background: rgba(245, 166, 35, 0.15);
+  color: #8a5a00;
+  border-color: rgba(245, 166, 35, 0.35);
+}
+
+.level-badge--high {
+  background: rgba(198, 40, 40, 0.1);
+  color: #b71c1c;
+  border-color: rgba(198, 40, 40, 0.25);
+}

@@ -1,0 +1,172 @@
+.live-map {
+  width: 100%;
+  max-width: var(--layout-max);
+  padding: 0 var(--space-5);
+  box-sizing: border-box;
+}
+
+.live-map__frame {
+  position: relative;
+  min-height: 220px;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-md);
+  background: #d8e8df;
+}
+
+@media (min-width: 640px) {
+  .live-map__frame {
+    min-height: 300px;
+  }
+}
+
+.live-map__basemap {
+  position: absolute;
+  inset: 0;
+}
+
+.live-map__leaflet {
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  z-index: 0;
+}
+
+.live-map__leaflet .leaflet-container {
+  width: 100%;
+  height: 100%;
+  font-family: var(--shahin-font, sans-serif);
+}
+
+.live-map__leaflet .leaflet-control-container a {
+  color: var(--color-primary-pressed);
+}
+
+.live-map__toolbar {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 1100;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: 0.5rem 0.75rem;
+  padding: 0.65rem 1rem;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 51, 31, 0.88) 0%,
+    rgba(0, 51, 31, 0.45) 100%
+  );
+  text-align: right;
+}
+
+.live-map__badge {
+  font-size: 0.6875rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  color: var(--color-primary-pressed);
+  background: rgba(255, 255, 255, 0.92);
+  padding: 0.25rem 0.55rem;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+}
+
+.live-map__title {
+  margin: 0;
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+@media (min-width: 640px) {
+  .live-map__title {
+    font-size: 1.1rem;
+  }
+}
+
+.live-map__footer {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 1100;
+  padding: 0.5rem 1rem 0.65rem;
+  pointer-events: none;
+  background: linear-gradient(
+    0deg,
+    rgba(0, 40, 28, 0.82) 0%,
+    transparent 100%
+  );
+}
+
+.live-map__hint {
+  margin: 0;
+  font-size: 0.75rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.92);
+  text-align: right;
+}
+
+@media (min-width: 640px) {
+  .live-map__hint {
+    font-size: 0.8rem;
+  }
+}
+
+/* أيقونة Leaflet المخصّصة */
+.live-map__leaflet-divicon {
+  background: transparent !important;
+  border: none !important;
+}
+
+.live-map__pin-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.live-map__mb-marker-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #c62828;
+  border: 2px solid #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+.live-map__leaflet-popup .leaflet-popup-content-wrapper {
+  direction: rtl;
+  text-align: right;
+  border-radius: 10px;
+  font-family: var(--shahin-font, sans-serif);
+}
+
+.live-map__leaflet-popup .leaflet-popup-content {
+  margin: 0.5rem 0.65rem;
+  min-height: 0;
+}
+
+.live-map__leaf-popup {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+/* داخل بطاقة الرئيسية */
+.live-map--embedded {
+  padding: 0;
+  max-width: none;
+}
+
+.live-map--embedded .live-map__toolbar {
+  min-height: 2.75rem;
+}
+
+.live-map--embedded .live-map__hint {
+  font-size: 0.7rem;
+}

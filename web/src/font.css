@@ -1,0 +1,11 @@
+/* خط الواجهة — Tajawal (تجوال) من Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap');
+
+/*
+  لاستخدام ملفات خط محلية بدل الاستيراد أعلاه، ضع الملفات في web/public/fonts/
+  ثم عرّف @font-face هنا وأزل سطر @import.
+*/
+
+:root {
+  --shahin-font: 'Tajawal', 'Segoe UI', Tahoma, sans-serif;
+}

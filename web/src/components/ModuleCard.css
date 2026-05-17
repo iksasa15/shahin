@@ -1,0 +1,108 @@
+.module-card {
+  position: relative;
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform 0.2s var(--ease-out, ease),
+    box-shadow 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.module-card--link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.module-card--link:focus-visible {
+  outline-offset: 3px;
+}
+
+.module-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-border-strong);
+}
+
+.module-card:active {
+  transform: translateY(-1px);
+}
+
+.module-card__body {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-5) var(--space-5);
+  text-align: right;
+}
+
+.module-card__icon-wrap {
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(
+    145deg,
+    var(--color-accent-soft),
+    rgba(0, 102, 51, 0.06)
+  );
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.module-card__icon {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+}
+
+.module-card__text {
+  flex: 1;
+  min-width: 0;
+}
+
+.module-card__title {
+  margin: 0 0 var(--space-1);
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: var(--color-primary-pressed);
+  line-height: 1.3;
+}
+
+.module-card__desc {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--color-text-secondary);
+}
+
+.module-card__chevron {
+  flex-shrink: 0;
+  margin-top: var(--space-1);
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  opacity: 0.4;
+  line-height: 1;
+  transition: opacity 0.2s ease, transform 0.2s var(--ease-out, ease);
+}
+
+.module-card--link:hover .module-card__chevron {
+  opacity: 0.95;
+  transform: translateX(-3px);
+}
+
+@media (min-width: 640px) {
+  .module-card__title {
+    font-size: 1.05rem;
+  }
+
+  .module-card__desc {
+    font-size: 0.8125rem;
+  }
+}
